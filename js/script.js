@@ -11,7 +11,7 @@ const suitesData = {
         ],
         amenities: ['TV', 'Som', 'Ar condicionado', 'Frigobar', 'Sauna', 'Chuveiro quente', 'Banheira'],
         pricing: [
-            { type: 'Estada de 2 horas', price: 'R$ 115,00', extra: 'Hora excedente: R$ 22,00' },
+            { type: 'Estada de 2 horas', price: 'R$ 125,00', extra: 'Hora excedente: R$ 22,00' },
             { type: 'Pernoite (12 horas)', price: 'R$ 175,00', extra: 'Hora excedente: R$ 22,00' }
         ]
     },
@@ -26,7 +26,7 @@ const suitesData = {
         ],
         amenities: ['TV', 'Som', 'Ar condicionado', 'Frigobar', 'Chuveiro quente'],
         pricing: [
-            { type: 'Estada de 2 horas', price: 'R$ 65,00', extra: 'Hora excedente: R$ 12,00' },
+            { type: 'Estada de 2 horas', price: 'R$ 70,00', extra: 'Hora excedente: R$ 12,00' },
             { type: 'Pernoite (12 horas)', price: 'R$ 100,00', extra: 'Hora excedente: R$ 12,00' }
         ]
     },
@@ -41,7 +41,7 @@ const suitesData = {
         ],
         amenities: ['TV', 'Som', 'Ar condicionado', 'Frigobar', 'Chuveiro quente', 'Banheira'],
         pricing: [
-            { type: 'Estada de 2 horas', price: 'R$ 90,00', extra: 'Hora excedente: R$ 16,00' },
+            { type: 'Estada de 2 horas', price: 'R$ 100,00', extra: 'Hora excedente: R$ 16,00' },
             { type: 'Pernoite (12 horas)', price: 'R$ 140,00', extra: 'Hora excedente: R$ 16,00' }
         ]
     },
@@ -56,7 +56,7 @@ const suitesData = {
         ],
         amenities: ['TV', 'Som', 'Ar condicionado', 'Frigobar', 'Sauna', 'Pole dance', 'Chuveiro quente', 'Banheira'],
         pricing: [
-            { type: 'Estada de 2 horas', price: 'R$ 140,00', extra: 'Hora excedente: R$ 22,00' },
+            { type: 'Estada de 2 horas', price: 'R$ 150,00', extra: 'Hora excedente: R$ 22,00' },
             { type: 'Pernoite (12 horas)', price: 'R$ 220,00', extra: 'Hora excedente: R$ 22,00' }
         ]
     }
@@ -189,4 +189,5 @@ document.addEventListener('DOMContentLoaded', function() {
     
     // Mostrar página inicial
     showHome();
+
 });
