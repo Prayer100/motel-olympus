@@ -11,8 +11,8 @@ const suitesData = {
         ],
         amenities: ['TV', 'Som', 'Ar condicionado', 'Frigobar', 'Sauna', 'Chuveiro quente', 'Banheira'],
         pricing: [
-            { type: 'Estada de 2 horas', price: 'R$ 125,00', extra: 'Hora excedente: R$ 22,00' },
-            { type: 'Pernoite (12 horas)', price: 'R$ 175,00', extra: 'Hora excedente: R$ 22,00' }
+            { type: 'Estada de 2 horas', price: 'R$ 135,00', extra: 'Hora excedente: R$ 24,00' },
+            { type: 'Pernoite (12 horas)', price: 'R$ 185,00', extra: 'Hora excedente: R$ 24,00' }
         ]
     },
     light: {
@@ -26,8 +26,8 @@ const suitesData = {
         ],
         amenities: ['TV', 'Som', 'Ar condicionado', 'Frigobar', 'Chuveiro quente'],
         pricing: [
-            { type: 'Estada de 2 horas', price: 'R$ 70,00', extra: 'Hora excedente: R$ 12,00' },
-            { type: 'Pernoite (12 horas)', price: 'R$ 100,00', extra: 'Hora excedente: R$ 12,00' }
+            { type: 'Estada de 2 horas', price: 'R$ 75,00', extra: 'Hora excedente: R$ 14,00' },
+            { type: 'Pernoite (12 horas)', price: 'R$ 110,00', extra: 'Hora excedente: R$ 14,00' }
         ]
     },
     standard: {
@@ -41,8 +41,8 @@ const suitesData = {
         ],
         amenities: ['TV', 'Som', 'Ar condicionado', 'Frigobar', 'Chuveiro quente', 'Banheira'],
         pricing: [
-            { type: 'Estada de 2 horas', price: 'R$ 100,00', extra: 'Hora excedente: R$ 16,00' },
-            { type: 'Pernoite (12 horas)', price: 'R$ 140,00', extra: 'Hora excedente: R$ 16,00' }
+            { type: 'Estada de 2 horas', price: 'R$ 110,00', extra: 'Hora excedente: R$ 18,00' },
+            { type: 'Pernoite (12 horas)', price: 'R$ 150,00', extra: 'Hora excedente: R$ 18,00' }
         ]
     },
     plus: {
@@ -56,8 +56,8 @@ const suitesData = {
         ],
         amenities: ['TV', 'Som', 'Ar condicionado', 'Frigobar', 'Sauna', 'Pole dance', 'Chuveiro quente', 'Banheira'],
         pricing: [
-            { type: 'Estada de 2 horas', price: 'R$ 150,00', extra: 'Hora excedente: R$ 22,00' },
-            { type: 'Pernoite (12 horas)', price: 'R$ 220,00', extra: 'Hora excedente: R$ 22,00' }
+            { type: 'Estada de 2 horas', price: 'R$ 160,00', extra: 'Hora excedente: R$ 24,00' },
+            { type: 'Pernoite (12 horas)', price: 'R$ 230,00', extra: 'Hora excedente: R$ 24,00' }
         ]
     }
 };
